@@ -1,0 +1,9 @@
+[project]
+name = "mcp-workspace"
+version = "0.1.0"
+description = "A centralized workspace for Model Context Protocol (MCP) courses, servers, and agents."
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.uv.workspace]
+members = ["MCP-Basic-Anthropic"]

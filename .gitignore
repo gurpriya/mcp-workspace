@@ -1,0 +1,45 @@
+# =========================
+# Python & Bytecode
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Secrets & Configuration
+# =========================
+.env
+.env.local
+.env.*
+
+# =========================
+# OS & IDE Files
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Build & Logs
+# =========================
+*.log
+build/
+dist/
+*.egg-info/
+
+# =========================
+# uv (Python Package Manager)
+# =========================
+.uv/
+.uv_cache/

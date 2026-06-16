@@ -1,0 +1,52 @@
+
+# =========================
+# uv (Python Package Manager)
+# =========================
+# Ignore uv's local cache/state directories if they generate in your project
+.uv/
+.uv_cache/
+
+
+# =========================
+# Python & Bytecode
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Secrets & Configuration
+# =========================
+# CRITICAL: Never commit your Anthropic API keys!
+.env
+.env.local
+.env.*
+
+# =========================
+# OS & IDE Files
+# =========================
+# Since you are on a Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code / PyCharm settings
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Build & Logs
+# =========================
+*.log
+build/
+dist/
+*.egg-info/
